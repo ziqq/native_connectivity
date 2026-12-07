@@ -1,0 +1,24 @@
+pubspec_overrides.yaml
+pubspec.lock
+.coverage/
+coverage/
+reports/
+build/
+mise.toml
+mise.lock
+justfile
+/tool/
+
+# Keep the example's Dart sources on pub.dev.
+/example/android/
+/example/ios/
+/example/macos/
+/example/windows/
+/example/linux/
+/example/web/
+
+# Ignore generated files from the example app.
+/example/.dart_tool/
+/example/.flutter-plugins
+/example/.flutter-plugins-dependencies
+/example/.metadata

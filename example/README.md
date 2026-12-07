@@ -1,6 +1,7 @@
 # Native Connectivity Example
 
-Run `flutter pub get` in this directory and select a supported device with `flutter run -d <device>`.
+Clone the [repository](https://github.com/ziqq/native_connectivity) to get the example's platform projects.
+From `example/`, run `flutter pub get` and select a supported device with `flutter run -d <device>`.
 
 Disconnect and reconnect the device's network to see the banner respond while the app stays open. Choose **Dio** or
 **HTTP**, enter a URL, and select **Send request** to see the response or transport error. The example sends a request
